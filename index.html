@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dareen Hazem — Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <h1 class="logo">Dareen Hazem</h1>
+      <ul class="nav-links">
+        <li><a href="#" class="active" data-section="home">Home</a></li>
+        <li><a href="#" data-section="about">About</a></li>
+        <li><a href="#" data-section="contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <main id="content">
+      <!-- 🏠 Home Section -->
+      <section id="home" class="section active">
+        <div class="home-container">
+          <div class="home-text">
+            <h2>Hi, I'm <span>Dareen Hazem Ragab Sayed</span></h2>
+            <h3>Software Tester</h3>
+            <p>
+              I’m passionate about ensuring software quality, functionality, and
+              user satisfaction through meticulous testing and analysis. My goal
+              is to contribute to reliable, high-performing applications that
+              users love.
+            </p>
+            <div class="home-buttons">
+              <a href="#" data-section="about" class="btn nav-btn"
+                >Learn More</a
+              >
+              <a href="#" data-section="contact" class="btn secondary nav-btn"
+                >Contact Me</a
+              >
+            </div>
+          </div>
+          <div class="home-img">
+            <div class="circle"></div>
+            <img src="https://via.placeholder.com/250" alt="Dareen Hazem" />
+          </div>
+        </div>
+      </section>
+
+      <!-- 👩‍💻 About Section -->
+      <section id="about" class="section">
+        <h2>About Me</h2>
+
+        <div class="about-section">
+          <h3>Objective</h3>
+          <p>
+            Passionate about software testing, I continuously develop my
+            technical and analytical skills through hands-on training and
+            self-learning. I’m dedicated to delivering reliable, high-quality
+            software and improving my testing expertise.
+          </p>
+        </div>
+
+        <div class="about-section">
+          <h3>Education</h3>
+          <p>
+            <strong>Bachelor's Degree:</strong> Faculty of Computers and
+            Information, Zagazig University (2023–2027)<br />
+            <strong>Last Year's Grade:</strong> Excellent
+          </p>
+        </div>
+
+        <div class="about-section">
+          <h3>Internships</h3>
+          <p>
+            <strong
+              >Software Testing Intern — Digital Egypt Pioneers Initiative
+              (DEPI)</strong
+            ><br />
+            <em>July 2025 – Present</em><br />
+            Gaining hands-on experience in manual, functional, and API testing
+            using Postman, Jira, and Excel. Designing and executing structured
+            test cases to ensure software accuracy and reliability.
+          </p>
+        </div>
+
+        <div class="about-section">
+          <h3>Skills</h3>
+          <ul>
+            <li><strong>Testing:</strong> Manual, API, Database Testing</li>
+            <li><strong>Tools:</strong> Jira, Trello, Postman</li>
+            <li><strong>Programming:</strong> Python, C++, Java</li>
+            <li><strong>Database:</strong> SQL</li>
+            <li>
+              <strong>Version Control & Methodologies:</strong> Git, Agile
+            </li>
+          </ul>
+        </div>
+
+        <div class="about-section">
+          <h3>Projects</h3>
+          <ul>
+            <li>Bang & Olufsen – Manual testing using Jira</li>
+            <li>Digital Minds – UI and regression testing</li>
+            <li>DemoBlaze – Full testing process with Jira</li>
+            <li>Guru99 Banking – End-to-end testing and bug reports</li>
+          </ul>
+        </div>
+
+        <div class="about-section">
+          <h3>Activities</h3>
+          <p>
+            <strong>Python Practice Group:</strong> Collaborated with peers to
+            enhance Python fundamentals and soft skills under a teaching
+            assistant’s supervision.
+          </p>
+        </div>
+      </section>
+
+      <!-- ✉️ Contact Section -->
+      <section id="contact" class="section">
+        <h2>Contact Me</h2>
+        <p>
+          If you'd like to get in touch, fill out the form below or reach me
+          directly:
+        </p>
+
+        <form
+          id="contact-form"
+          action="mailto:dareen.hazem2005@gmail.com"
+          method="POST"
+          enctype="text/plain"
+        >
+          <input type="text" name="name" placeholder="Your Name" required />
+          <input type="email" name="email" placeholder="Your Email" required />
+          <textarea
+            name="message"
+            rows="5"
+            placeholder="Your Message..."
+            required
+          ></textarea>
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+
+        <div class="contact-info">
+          <p><strong>📞 Phone:</strong> 01020033816</p>
+          <p><strong>📧 Email:</strong> dareen.hazem2005@gmail.com</p>
+          <p><strong>📍 Location:</strong> Egypt, Zagazig</p>
+          <div class="links">
+            <a href="#" target="_blank">LinkedIn</a> |
+            <a href="#" target="_blank">GitHub</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
